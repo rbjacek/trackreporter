@@ -903,6 +903,17 @@ body:not(.fleet-workspace-active) .page > footer {background:#082b49!important;c
 .fleet-login-wheel{width:44px;height:44px;border:4px solid #456078;border-top-color:#67d2ff;border-radius:50%;margin:auto;animation:fleetLoginSpin .8s linear infinite}
 @keyframes fleetLoginSpin{to{transform:rotate(360deg)}}
 </style>
+<style id="fleet-mobile-viewport-fix">
+@media (max-width:760px) {
+  body.fleet-workspace-active .page { position:fixed!important; inset:0!important; height:100vh!important; height:100dvh!important; min-height:0!important; overflow:hidden!important; }
+  body.fleet-workspace-active #fleet-web,
+  body.fleet-workspace-active #fleet-content.fleet-workspace { height:100%!important; min-height:0!important; box-sizing:border-box; }
+  body.fleet-workspace-active .fleet-shell { position:fixed; top:0; left:0; right:0; height:100vh; height:100dvh; height:var(--fleet-visible-height,100dvh); min-height:0; overflow:hidden; box-sizing:border-box; z-index:100; }
+  body.fleet-workspace-active .fleet-shell-body { flex:1 1 0; min-height:0; overflow:hidden; }
+  body.fleet-workspace-active .fleet-mobile-nav { flex:0 0 auto; margin:0; padding-bottom:calc(8px + env(safe-area-inset-bottom, 0px)); }
+  body.fleet-workspace-active .fleet-main { min-height:0; overflow-y:auto!important; }
+}
+</style>
 </head>
 
 <body class="fleet-guest">
@@ -1228,7 +1239,7 @@ window.addEventListener('load', function() {
   window.__fleetModuleRequested = true;
   const script = document.createElement('script');
   script.type = 'module';
-  script.src = './app.min.js?v=20261130-fleet-login-progress-v2';
+  script.src = './app.min.js?v=20261130-fleet-account-picker-v4';
   script.onerror = function () {
     window.setFleetLoginProgress(null);
     const el = document.getElementById('fleet-status');
