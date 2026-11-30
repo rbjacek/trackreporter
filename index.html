@@ -57,6 +57,7 @@ gtag('event', 'TrackReporterView2');
 
   <link rel="stylesheet" href="./style.min.css?v=20261026-active-live">
   <link rel="stylesheet" href="./blog/blog.css?v=20261026">
+  <link rel="preconnect" href="https://app.trysoro.com" crossorigin>
   <!-- Mobile navigation: keep Android app, Your Fleet and Blog visible. -->
   <style>
     @media (max-width: 640px) {
@@ -1158,22 +1159,54 @@ body.fleet-workspace-active .page > .latest-guides,body.fleet-workspace-active .
 window.__fleetModuleStarted = false;
 window.addEventListener('error', function(event) {
   const status = document.getElementById('fleet-status');
-  if (status) status.textContent = 'JavaScript error: ' + (event.message || 'Script loading failed') + '. Check browser Console (F12).';
+  if (status && window.__fleetModuleRequested) status.textContent = 'JavaScript error: ' + (event.message || 'Script loading failed') + '. Check browser Console (F12).';
 });
 window.addEventListener('unhandledrejection', function(event) {
   const status = document.getElementById('fleet-status');
-  if (status) status.textContent = 'Script error: ' + (event.reason?.message || String(event.reason)) + '. Check browser Console (F12).';
+  if (status && window.__fleetModuleRequested) status.textContent = 'Script error: ' + (event.reason?.message || String(event.reason)) + '. Check browser Console (F12).';
 });
 window.addEventListener('load', function() {
   setTimeout(function() {
-    if (!window.__fleetModuleStarted) {
+    if (window.__fleetModuleRequested && !window.__fleetModuleStarted) {
       const status = document.getElementById('fleet-status');
       if (status) status.textContent = 'Firebase module did not start. Open F12 → Console and check blocked imports, network or CSP errors.';
     }
   }, 1800);
 });
 </script>
-<script type="module" src="./app.min.js?v=20261126-owner-only-v1"></script>
+<script>
+// Load the large Fleet/Firebase module only for the authenticated workspace.
+// This keeps the public homepage lightweight and preserves Google redirect login.
+(function () {
+  const query = new URLSearchParams(location.search);
+  const requested = query.get('fleetLogin') === '1' ||
+    query.has('fleet') || location.hash === '#fleet-web';
+  const returnKey = 'trackreporter_fleet_google_redirect_pending';
+  let returning = false;
+  try {
+    returning = sessionStorage.getItem(returnKey) === '1';
+    if (requested) sessionStorage.setItem(returnKey, '1');
+  } catch (e) { /* Privacy settings may block sessionStorage. */ }
+  if (!requested && !returning) {
+    // The visible 'Sign in with Google' button in the public Fleet preview
+    // must continue to work even though the full Fleet module is not loaded.
+    document.getElementById('fleet-login')?.addEventListener('click', function () {
+      location.assign('./?fleetLogin=1');
+    });
+    return;
+  }
+
+  window.__fleetModuleRequested = true;
+  const script = document.createElement('script');
+  script.type = 'module';
+  script.src = './app.min.js?v=20261130-public-lazy-fleet-v1';
+  script.onerror = function () {
+    const el = document.getElementById('fleet-status');
+    if (el) el.textContent = 'Could not load My Fleet. Please refresh the page.';
+  };
+  document.body.appendChild(script);
+})();
+</script>
 
 </body>
 </html>
