@@ -37,7 +37,7 @@ gtag('event', 'TrackReporterView2');
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <meta name="trackreporter-build" content="20261130-landing-refresh-v1">
+  <meta name="trackreporter-build" content="20261201-mobile-first-v2">
   <meta name="description" content="Document field work with GPS routes, timestamped photos and PDF reports. Manage your fleet and Work Orders with Track Reporter.">  
   <meta name="keywords" content="inspection report, inspection app, GPS evidence, photo evidence, insurance inspection, damage inspection, site inspection, field report, proof of work, audit report">
   <meta name="author" content="Track Reporter">
@@ -894,47 +894,11 @@ body:not(.fleet-workspace-active) #fleet-web .fleet-heading h2 {color:#fff!impor
 body:not(.fleet-workspace-active) #fleet-web .fleet-heading p {color:#d5e5f3!important;}
 body:not(.fleet-workspace-active) .page > footer {background:#082b49!important;color:#fff!important;padding:24px;border-radius:14px;text-align:center;}
 </style>
-<style>
-#fleet-login-overlay[hidden]{display:none!important}
-#fleet-login-overlay{position:fixed;inset:0;z-index:2147483647;display:grid;place-items:center;background:rgba(5,15,28,.76);padding:20px;box-sizing:border-box}
-#fleet-login-overlay .fleet-login-card{width:min(100%,360px);box-sizing:border-box;padding:30px 22px;text-align:center;background:#142b43;color:#fff;border:1px solid #7193af;border-radius:18px;box-shadow:0 12px 48px #0008;font:inherit}
-#fleet-login-overlay strong{display:block;font-size:20px;margin:16px 0 8px}
-#fleet-login-overlay p{color:#d5e5f2;font-size:14px;line-height:1.5;margin:0}
-.fleet-login-wheel{width:44px;height:44px;border:4px solid #456078;border-top-color:#67d2ff;border-radius:50%;margin:auto;animation:fleetLoginSpin .8s linear infinite}
-@keyframes fleetLoginSpin{to{transform:rotate(360deg)}}
-</style>
-<style id="fleet-mobile-viewport-fix">
-@media (max-width:760px) {
-  body.fleet-workspace-active .page { position:fixed!important; inset:0!important; height:100vh!important; height:100dvh!important; min-height:0!important; overflow:hidden!important; }
-  body.fleet-workspace-active #fleet-web,
-  body.fleet-workspace-active #fleet-content.fleet-workspace { height:100%!important; min-height:0!important; box-sizing:border-box; }
-  body.fleet-workspace-active .fleet-shell { position:fixed; top:0; left:0; right:0; height:100vh; height:100dvh; height:var(--fleet-visible-height,100dvh); min-height:0; overflow:hidden; box-sizing:border-box; z-index:100; }
-  body.fleet-workspace-active .fleet-shell-body { flex:1 1 0; min-height:0; overflow:hidden; }
-  body.fleet-workspace-active .fleet-mobile-nav { flex:0 0 auto; margin:0; padding-bottom:calc(8px + env(safe-area-inset-bottom, 0px)); }
-  body.fleet-workspace-active .fleet-main { min-height:0; overflow-y:auto!important; }
-}
-</style>
-<style id="tr-compact-public-header">
-body:not(.fleet-workspace-active) .page > .nav {position:sticky!important;top:0;z-index:90;display:flex!important;flex-wrap:nowrap!important;align-items:center;justify-content:space-between;gap:12px;background:#fff!important;color:#0f172a!important;padding:8px 10px!important;min-height:64px;box-sizing:border-box;border-radius:0!important;border:0!important;border-bottom:1px solid #e2e8f0!important;box-shadow:none!important;margin:0 0 12px!important;overflow:visible!important;}
-body:not(.fleet-workspace-active) .page > .nav > .brand {display:flex;align-items:center;gap:7px;width:auto!important;min-width:0;margin-right:auto!important;color:#0f172a!important;font-size:17px;font-weight:750;line-height:1.1;}
-body:not(.fleet-workspace-active) .nav .brand img {width:34px!important;height:34px!important;object-fit:contain;background:transparent!important;box-shadow:none!important;border:0!important;padding:0!important;flex-shrink:0;}
-body:not(.fleet-workspace-active) .page > .nav > a.nav-cta:not(.fleet-nav-link):not(.blog-nav-link),body:not(.fleet-workspace-active) .page > .nav > a.fleet-nav-link {padding:9px 12px!important;border:1px solid #0066d6!important;border-radius:8px!important;white-space:nowrap!important;justify-content:center!important;font-size:13px!important;line-height:1.2!important;min-height:36px!important;box-sizing:border-box;}
-body:not(.fleet-workspace-active) .page > .nav > a.nav-cta:not(.fleet-nav-link):not(.blog-nav-link) {background:#0066d6!important;color:#fff!important;order:2;}
-body:not(.fleet-workspace-active) .page > .nav > a.fleet-nav-link {background:#fff!important;color:#0756a6!important;order:1;}
-body:not(.fleet-workspace-active) .page > .nav > a.blog-nav-link {color:#334155!important;order:3;}
-.tr-nav-more {display:none;}
-body:not(.fleet-workspace-active) .page > .hero {margin-top:0!important;}
-@media(max-width:640px){
-body:not(.fleet-workspace-active) .page > .nav {gap:6px;padding:7px 2px!important;}
-body:not(.fleet-workspace-active) .page > .nav > .brand {font-size:14px;gap:4px;}
-body:not(.fleet-workspace-active) .nav .brand img {width:28px!important;height:28px!important;}
-body:not(.fleet-workspace-active) .page > .nav > a.nav-cta:not(.fleet-nav-link):not(.blog-nav-link),body:not(.fleet-workspace-active) .page > .nav > a.fleet-nav-link {padding:8px 7px!important;font-size:12px!important;}
-body:not(.fleet-workspace-active) .page > .nav > a.blog-nav-link {display:none!important;}
-.tr-nav-more {display:block;position:relative;order:3;flex-shrink:0;}
-.tr-nav-more summary {list-style:none;cursor:pointer;width:30px;height:36px;display:grid;place-items:center;color:#0f172a;font-size:23px;}
-.tr-nav-more summary::-webkit-details-marker {display:none;}
-.tr-nav-more a {position:absolute;right:0;top:42px;min-width:110px;padding:12px 16px;background:#fff;color:#0756a6;border:1px solid #e2e8f0;border-radius:8px;box-shadow:0 8px 24px #0f172a20;text-decoration:none;}
-}
+<style id="web-onboarding-style">
+#web-onboarding{box-sizing:border-box;max-width:880px;margin:24px auto 28px;padding:clamp(14px,2.5vw,24px);background:#fff;border:1px solid #dce5ed;border-radius:20px;color:#334155;box-shadow:0 8px 30px #082b4910}#web-onboarding [hidden]{display:none!important}.ob-top,.ob-bottom{display:flex;align-items:center;justify-content:space-between;gap:12px}.ob-top strong{color:#0f172a;font-size:18px}.ob-progress{display:flex;gap:5px;margin:14px 0}.ob-progress span{flex:1;height:5px;border-radius:6px;background:#dce5ed}.ob-progress span.filled{background:#0066d6}.ob-slide{text-align:center}.ob-slide img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:13px}.ob-slide h1,.ob-slide h2{font-size:clamp(24px,3vw,34px);line-height:1.2;color:#0f172a!important;margin:18px 0 8px}.ob-slide p{color:#334155!important;margin:8px 0;line-height:1.5}.ob-features{font-size:14px}.ob-actions{display:flex;flex-direction:column;gap:9px;margin:18px 0 10px}.ob-actions button,.ob-actions a{box-sizing:border-box;display:block;width:100%;text-align:center;padding:13px 16px;border:1px solid #0066d6;border-radius:9px;font:inherit;font-weight:700;cursor:pointer;text-decoration:none}.ob-actions button{background:#0066d6;color:white}.ob-actions a{color:#0066d6;background:white}.ob-actions button[hidden]+a{background:#0066d6;color:white}.ob-bottom button{background:transparent;color:#0756a6;border:0;padding:10px;cursor:pointer;font:inherit}.ob-bottom button:disabled{opacity:.35;cursor:default}.ob-dots{display:flex;gap:4px}.ob-dots button{padding:10px;position:relative}.ob-dots button:after{content:'';position:absolute;inset:6px;border-radius:50%;background:#cbd5e1}.ob-dots button[aria-current=step]:after{background:#0066d6}body.fleet-workspace-active #web-onboarding{display:none!important}body:not(.fleet-workspace-active) #fleet-web{display:none!important}body.fleet-login-requested:not(.fleet-workspace-active) #fleet-web{display:block!important}body.fleet-login-requested:not(.fleet-workspace-active) #web-onboarding,body.fleet-login-requested:not(.fleet-workspace-active) .latest-guides{display:none!important}
+</style><style id="mobile-first-v2">
+#web-onboarding .ob-actions a{background:#0066d6;color:#fff;min-height:48px;display:flex;align-items:center;justify-content:center}#web-onboarding .ob-bottom button{min-height:44px}#web-onboarding .ob-slide{touch-action:pan-y}#web-onboarding .ob-top strong{display:none}#web-onboarding .ob-top{justify-content:flex-end;font-size:12px}#web-onboarding .ob-progress{margin:5px 0 10px}#web-onboarding .ob-slide h1,#web-onboarding .ob-slide h2{margin:12px 0 5px}#web-onboarding .ob-actions{margin:8px 0 0}#web-onboarding .ob-bottom{margin-top:5px}#web-onboarding .ob-slide p{margin:5px 0;min-height:3em}#web-onboarding .ob-slide img{max-height:380px}#web-onboarding .ob-dots button{min-width:24px}
+@media(max-width:640px){body:not(.fleet-workspace-active) .page > .nav{padding:8px 10px!important;gap:8px!important;flex-wrap:nowrap!important;min-height:48px;box-sizing:border-box}body:not(.fleet-workspace-active) .page > .nav > .brand{width:auto!important;flex:1;min-width:0;font-size:14px;white-space:nowrap}body:not(.fleet-workspace-active) .page > .nav > .brand img{width:26px;height:26px}body:not(.fleet-workspace-active) .page > .nav > a.nav-cta:not(.fleet-nav-link):not(.blog-nav-link){display:none!important}body:not(.fleet-workspace-active) .page > .nav > a.nav-cta{font-size:12px!important;white-space:nowrap;min-height:40px}#web-onboarding{margin:8px auto 12px;padding:10px;border-radius:12px;box-shadow:none}#web-onboarding .ob-slide img{aspect-ratio:4/3;max-height: min(36svh,280px)}#web-onboarding .ob-slide h1,#web-onboarding .ob-slide h2{font-size:clamp(21px,5.7vw,26px)}#web-onboarding .ob-slide p{font-size:15px;line-height:1.35}#web-onboarding .ob-bottom button{font-size:14px}#web-onboarding .ob-actions a{font-size:16px}.latest-guides{margin:12px 0!important;padding:12px!important}.latest-guides #soro-blog .soro-blog-card{flex-direction:row!important;align-items:center!important;gap:0!important}.latest-guides #soro-blog .soro-blog-card-image{width:88px!important;height:76px!important;flex:0 0 88px!important;object-fit:cover!important}.latest-guides #soro-blog .soro-blog-card-content{padding:8px!important;min-width:0}.latest-guides #soro-blog .soro-blog-card-title{font-size:14px!important;margin:0!important}.latest-guides #soro-blog .soro-blog-card-excerpt{display:none!important}.latest-guides #soro-blog .soro-blog-list{gap:8px!important}}
 </style>
 </head>
 
@@ -949,76 +913,25 @@ body:not(.fleet-workspace-active) .page > .nav > a.blog-nav-link {display:none!i
       <a class="nav-cta"
          href="https://play.google.com/store/apps/details?id=com.trackreporter"
          onclick="return gtag_report_conversion('https://play.google.com/store/apps/details?id=com.trackreporter');">
-        Get App
+        Get Android app
       </a>
       <a class="nav-cta fleet-nav-link" href="./?fleetLogin=1">My Fleet</a>
       <a class="nav-cta blog-nav-link" href="./blog/">Blog</a>
-      <details class="tr-nav-more"><summary aria-label="Open navigation menu">&#9776;</summary><a href="./blog/">Blog</a></details>
     </nav>
 
 
 
 
-    <section class="hero">
-      <div>
-        <div class="badge">GPS Evidence • Fleet Live • PDF Reports • Offline</div>
-
-        <h1>Every job. Every route. Every photo. Documented.</h1>
-        <p class="subtitle">
-          Document completed work, capture GPS photo evidence and share professional PDF reports. Manage field teams and Work Orders in one platform.
-        </p>
-        <div class="hero-actions">
-          <a class="hero-install-link"
-             href="https://play.google.com/store/apps/details?id=com.trackreporter"
-             onclick="return gtag_report_conversion(this.href);">
-            Get Track Reporter for Android
-          </a>
-        </div>
-      </div>
-
-      <div class="tr-hero-photo"><img src="marketing/hero.webp" alt="Field professional using a smartphone beside a service vehicle" fetchpriority="high" width="556" height="415"></div>
-    </section>
-
-<section id="solutions" class="tr-public"><div class="tr-heading"><span>BUILT FOR FIELD WORK</span><h2>Whatever your job, keep the evidence.</h2></div><div class="tr-use-grid"><article class="tr-use"><img src="marketing/inspection.webp" alt="" loading="lazy" decoding="async" width="280" height="165"><h3>Property & Site Inspections</h3><p>Document site visits and property conditions.</p></article><article class="tr-use"><img src="marketing/insurance.webp" alt="" loading="lazy" decoding="async" width="280" height="165"><h3>Insurance & Damage Assessment</h3><p>Capture location-tagged damage evidence.</p></article><article class="tr-use"><img src="marketing/delivery.webp" alt="" loading="lazy" decoding="async" width="280" height="165"><h3>Delivery & Transportation</h3><p>Document journeys, deliveries and stops.</p></article><article class="tr-use"><img src="marketing/security.webp" alt="" loading="lazy" decoding="async" width="280" height="165"><h3>Security Patrols</h3><p>Review patrol routes and incident evidence.</p></article><article class="tr-use"><img src="marketing/maintenance.webp" alt="" loading="lazy" decoding="async" width="280" height="165"><h3>Field Service & Maintenance</h3><p>Document service visits and completed jobs.</p></article><article class="tr-use"><img src="marketing/construction.webp" alt="" loading="lazy" decoding="async" width="280" height="165"><h3>Construction & Audits</h3><p>Record progress and inspection findings.</p></article><article class="tr-use"><img src="marketing/agriculture.webp" alt="" loading="lazy" decoding="async" width="280" height="165"><h3>Agriculture & Environment</h3><p>Document field surveys and observations.</p></article><article class="tr-use"><img src="marketing/cleaning.webp" alt="" loading="lazy" decoding="async" width="280" height="165"><h3>Cleaning & Facility Management</h3><p>Document service locations and completed assignments.</p></article></div></section>
-<section class="public-how tr-public"><div class="tr-heading"><h2>From assignment to proof of work.</h2></div><div class="public-how__steps"><div class="public-how__step"><strong>1. Assign a job</strong><p>Create a Work Order for your team.</p></div><div class="public-how__step"><strong>2. Record field activity</strong><p>Capture GPS routes, even offline.</p></div><div class="public-how__step"><strong>3. Capture evidence</strong><p>Add timestamped GPS photos.</p></div><div class="public-how__step"><strong>4. Complete & report</strong><p>Link routes to the job and share a PDF report.</p></div></div></section>
-<section id="features" class="section features">
-  <div class="card">
-    <h3>GPS Documentation</h3>
-    <p>Record routes with timestamps, distance and map visualization for reliable inspection records.</p>
-  </div>
-
-  <div class="card">
-    <h3>GPS Photo Evidence</h3>
-    <p>Capture photos linked to precise GPS coordinates, timestamps, categories and notes.</p>
-  </div>
-
-  <div class="card">
-    <h3>Professional PDF Reports</h3>
-    <p>Generate professional PDF reports and share verified field work with clients or your team.</p>
-  </div>
-
-  
-<div class="card">
-  <h3>Fleet Monitoring & Route History</h3>
-  <p>
-    Monitor fleet members' locations in real time,
-    browse their shared route history and display
-    multiple recorded routes on an interactive map.
-  </p>
-</div>
-
-<div class="card">
-  <h3>Work Order Management</h3>
-  <p>Create and assign work orders to fleet members, track progress and completion, and link recorded GPS routes to specific jobs.</p>
-</div>
-  
-</section>
+<section id="web-onboarding" aria-label="Discover Track Reporter"><div class="ob-top"><strong>Track Reporter</strong><span id="ob-count" aria-live="polite">1 / 4</span></div><div class="ob-progress" aria-hidden="true"><span></span><span></span><span></span><span></span></div><article class="ob-slide" data-step="1" ><img src="marketing/delivery.webp" alt="Record your routes" fetchpriority="high" decoding="async"><h1>Record your routes</h1><p>Track your GPS routes, distance and time.</p></article><article class="ob-slide" data-step="2" hidden><img src="marketing/inspection.webp" alt="Document your field work" loading="lazy" decoding="async"><h2>Document your field work</h2><p>Capture GPS photos and create PDF reports.</p></article><article class="ob-slide" data-step="3" hidden><img src="marketing/maintenance.webp" alt="Manage your entire team" loading="lazy" decoding="async"><h2>Manage your entire team</h2><p>Track your team and assign Work Orders.</p></article><article class="ob-slide" data-step="4" hidden><img src="marketing/hero.webp" alt="Create your report" loading="lazy" decoding="async"><h2>Create your report</h2><p>Your routes, photos and field work in one report.</p></article><div class="ob-bottom"><button id="ob-back" type="button" disabled>Back</button><div class="ob-dots"><button type="button" data-go="0" aria-label="Step 1"></button><button type="button" data-go="1" aria-label="Step 2"></button><button type="button" data-go="2" aria-label="Step 3"></button><button type="button" data-go="3" aria-label="Step 4"></button></div><div class="ob-actions"><a id="ob-cta" href="https://play.google.com/store/apps/details?id=com.trackreporter">Create your report now</a></div><button id="ob-next" type="button">Next ›</button></div></section>
+<script>
+(function(){const root=document.getElementById('web-onboarding'), slides=[...root.querySelectorAll('.ob-slide')], dots=[...root.querySelectorAll('[data-go]')], bars=[...root.querySelectorAll('.ob-progress span')], next=document.getElementById('ob-next'), back=document.getElementById('ob-back'), cta=document.getElementById('ob-cta');let step=0;const track=(name,params)=>{if(typeof gtag==='function')gtag('event',name,params)};function show(n){step=Math.max(0,Math.min(3,n));slides.forEach((s,i)=>s.hidden=i!==step);dots.forEach((d,i)=>d.setAttribute('aria-current',i===step?'step':'false'));bars.forEach((b,i)=>b.classList.toggle('filled',i<=step));document.getElementById('ob-count').textContent=(step+1)+' / 4';back.disabled=step===0;next.disabled=step===3;track('web_onboarding_view',{step:step+1});}next.onclick=()=>{track('web_onboarding_next',{step:step+1});show(step+1)};back.onclick=()=>show(step-1);dots.forEach((d,i)=>d.onclick=()=>show(i));cta.addEventListener('click',()=>{track('web_google_play_click',{step:step+1,source:'onboarding'});track('conversion',{'send_to':'AW-17236374089/leRNCLrjh8McEMnk-JpA','value':1,'currency':'PLN'});});let x=0,y=0;root.addEventListener("touchstart",e=>{x=e.changedTouches[0].clientX;y=e.changedTouches[0].clientY},{passive:true});root.addEventListener("touchend",e=>{const dx=e.changedTouches[0].clientX-x,dy=e.changedTouches[0].clientY-y;if(Math.abs(dx)>50&&Math.abs(dx)>Math.abs(dy)*1.5)show(step+(dx<0?1:-1));},{passive:true});show(0);})();
+</script>
 <section id="latest-articles" class="latest-guides" aria-labelledby="latest-guides-title">
   <div class="latest-guides__heading">
     <div>
-      <span class="blog-eyebrow">FIELD WORK INSIGHTS</span>
+      
       <h2 id="latest-guides-title">Latest articles</h2>
-      <p class="latest-guides__intro">New articles from our blog on GPS documentation, inspections, and work orders.</p>
+      
     </div>
     <a class="latest-guides__viewall" href="./blog/">All articles</a>
   </div>
@@ -1175,23 +1088,7 @@ body:not(.fleet-workspace-active) .page > .nav > a.blog-nav-link {display:none!i
 </section>
 
 
-<section class="section final-cta">
-  <h2>Verify field work with GPS evidence.</h2>
-<p>
-  Record routes, capture GPS photo evidence,
-  monitor field teams live, browse shared route
-  history on an interactive map and generate
-  professional reports for customers, audits
-  and internal documentation. Assign work orders
-  and link GPS routes to completed tasks.
-</p>
 
-  <a class="play-btn"
-     href="https://play.google.com/store/apps/details?id=com.trackreporter"
-     onclick="return gtag_report_conversion('https://play.google.com/store/apps/details?id=com.trackreporter');">
-    <img src="google-play-badge.png" alt="Get it on Google Play">
-  </a>
-</section>
    
 
 
@@ -1201,25 +1098,15 @@ body:not(.fleet-workspace-active) .page > .nav > a.blog-nav-link {display:none!i
     </footer>
   </main>
 
-<div id="fleet-login-overlay" hidden role="status" aria-live="polite" aria-atomic="true"><div class="fleet-login-card"><div class="fleet-login-wheel" aria-hidden="true"></div><strong>Signing in to My Fleet…</strong><p id="fleet-login-stage">Please wait…</p></div></div>
-<script>
-window.setFleetLoginProgress = function(message) {
-  const overlay = document.getElementById('fleet-login-overlay');
-  overlay.hidden = !message;
-  if(message) document.getElementById('fleet-login-stage').textContent = message;
-};
-</script>
 <script>
 // Diagnostic: surface module loading failures directly on the page.
 window.__fleetModuleStarted = false;
 window.addEventListener('error', function(event) {
   const status = document.getElementById('fleet-status');
-  if (!document.getElementById('fleet-login-overlay').hidden) window.setFleetLoginProgress(null);
   if (status && window.__fleetModuleRequested) status.textContent = 'JavaScript error: ' + (event.message || 'Script loading failed') + '. Check browser Console (F12).';
 });
 window.addEventListener('unhandledrejection', function(event) {
   const status = document.getElementById('fleet-status');
-  if (!document.getElementById('fleet-login-overlay').hidden) window.setFleetLoginProgress(null);
   if (status && window.__fleetModuleRequested) status.textContent = 'Script error: ' + (event.reason?.message || String(event.reason)) + '. Check browser Console (F12).';
 });
 window.addEventListener('load', function() {
@@ -1248,23 +1135,17 @@ window.addEventListener('load', function() {
     // The visible 'Sign in with Google' button in the public Fleet preview
     // must continue to work even though the full Fleet module is not loaded.
     document.getElementById('fleet-login')?.addEventListener('click', function () {
-      window.setFleetLoginProgress('Opening My Fleet…');
       location.assign('./?fleetLogin=1');
     });
-    document.querySelector('.fleet-nav-link')?.addEventListener('click', function(event) {
-      if(event.button===0 && !event.ctrlKey && !event.metaKey && !event.shiftKey && !event.altKey) window.setFleetLoginProgress('Opening My Fleet…');
-    });
-    window.addEventListener('pageshow', function(event){if(event.persisted)window.setFleetLoginProgress(null);});
     return;
   }
 
-  window.setFleetLoginProgress('Connecting to My Fleet…');
+  document.body.classList.add("fleet-login-requested");
   window.__fleetModuleRequested = true;
   const script = document.createElement('script');
   script.type = 'module';
-  script.src = './app.min.js?v=20261130-fleet-account-picker-v4';
+  script.src = './app.min.js?v=20261130-public-lazy-fleet-v1';
   script.onerror = function () {
-    window.setFleetLoginProgress(null);
     const el = document.getElementById('fleet-status');
     if (el) el.textContent = 'Could not load My Fleet. Please refresh the page.';
   };
