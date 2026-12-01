@@ -914,6 +914,28 @@ body:not(.fleet-workspace-active) .page > footer {background:#082b49!important;c
   body.fleet-workspace-active .fleet-main { min-height:0; overflow-y:auto!important; }
 }
 </style>
+<style id="tr-compact-public-header">
+body:not(.fleet-workspace-active) .page > .nav {position:sticky!important;top:0;z-index:90;display:flex!important;flex-wrap:nowrap!important;align-items:center;justify-content:space-between;gap:12px;background:#fff!important;color:#0f172a!important;padding:8px 10px!important;min-height:64px;box-sizing:border-box;border-radius:0!important;border:0!important;border-bottom:1px solid #e2e8f0!important;box-shadow:none!important;margin:0 0 12px!important;overflow:visible!important;}
+body:not(.fleet-workspace-active) .page > .nav > .brand {display:flex;align-items:center;gap:7px;width:auto!important;min-width:0;margin-right:auto!important;color:#0f172a!important;font-size:17px;font-weight:750;line-height:1.1;}
+body:not(.fleet-workspace-active) .nav .brand img {width:34px!important;height:34px!important;object-fit:contain;background:transparent!important;box-shadow:none!important;border:0!important;padding:0!important;flex-shrink:0;}
+body:not(.fleet-workspace-active) .page > .nav > a.nav-cta:not(.fleet-nav-link):not(.blog-nav-link),body:not(.fleet-workspace-active) .page > .nav > a.fleet-nav-link {padding:9px 12px!important;border:1px solid #0066d6!important;border-radius:8px!important;white-space:nowrap!important;justify-content:center!important;font-size:13px!important;line-height:1.2!important;min-height:36px!important;box-sizing:border-box;}
+body:not(.fleet-workspace-active) .page > .nav > a.nav-cta:not(.fleet-nav-link):not(.blog-nav-link) {background:#0066d6!important;color:#fff!important;order:2;}
+body:not(.fleet-workspace-active) .page > .nav > a.fleet-nav-link {background:#fff!important;color:#0756a6!important;order:1;}
+body:not(.fleet-workspace-active) .page > .nav > a.blog-nav-link {color:#334155!important;order:3;}
+.tr-nav-more {display:none;}
+body:not(.fleet-workspace-active) .page > .hero {margin-top:0!important;}
+@media(max-width:640px){
+body:not(.fleet-workspace-active) .page > .nav {gap:6px;padding:7px 2px!important;}
+body:not(.fleet-workspace-active) .page > .nav > .brand {font-size:14px;gap:4px;}
+body:not(.fleet-workspace-active) .nav .brand img {width:28px!important;height:28px!important;}
+body:not(.fleet-workspace-active) .page > .nav > a.nav-cta:not(.fleet-nav-link):not(.blog-nav-link),body:not(.fleet-workspace-active) .page > .nav > a.fleet-nav-link {padding:8px 7px!important;font-size:12px!important;}
+body:not(.fleet-workspace-active) .page > .nav > a.blog-nav-link {display:none!important;}
+.tr-nav-more {display:block;position:relative;order:3;flex-shrink:0;}
+.tr-nav-more summary {list-style:none;cursor:pointer;width:30px;height:36px;display:grid;place-items:center;color:#0f172a;font-size:23px;}
+.tr-nav-more summary::-webkit-details-marker {display:none;}
+.tr-nav-more a {position:absolute;right:0;top:42px;min-width:110px;padding:12px 16px;background:#fff;color:#0756a6;border:1px solid #e2e8f0;border-radius:8px;box-shadow:0 8px 24px #0f172a20;text-decoration:none;}
+}
+</style>
 </head>
 
 <body class="fleet-guest">
@@ -927,10 +949,11 @@ body:not(.fleet-workspace-active) .page > footer {background:#082b49!important;c
       <a class="nav-cta"
          href="https://play.google.com/store/apps/details?id=com.trackreporter"
          onclick="return gtag_report_conversion('https://play.google.com/store/apps/details?id=com.trackreporter');">
-        Get Android app
+        Get App
       </a>
       <a class="nav-cta fleet-nav-link" href="./?fleetLogin=1">My Fleet</a>
       <a class="nav-cta blog-nav-link" href="./blog/">Blog</a>
+      <details class="tr-nav-more"><summary aria-label="Open navigation menu">&#9776;</summary><a href="./blog/">Blog</a></details>
     </nav>
 
 
