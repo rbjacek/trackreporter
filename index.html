@@ -1102,6 +1102,19 @@ body.fleet-workspace-active .fleet-access-actions button:first-child{background:
 body.fleet-workspace-active #tr-fleet-loading{background:#dce9f4;color:#3d3d3d;border:1px solid #c3d3df;}
 body.fleet-workspace-active{color-scheme:light;background:#f4f7fb!important;color:#17283c!important;}body.fleet-workspace-active .page,body.fleet-workspace-active .fleet-shell,body.fleet-workspace-active .fleet-main{background:#f4f7fb!important;color:#17283c!important;}body.fleet-workspace-active .fleet-shell{--fleet-line:#d5e0eb;--fleet-panel:#fff;--fleet-muted:#52657a;--fleet-accent:#0066c7;}body.fleet-workspace-active :is(.fleet-topbar,.fleet-rail,.fleet-mobile-nav){background:#fff!important;border-color:#d5e0eb!important;color:#17283c!important;}body.fleet-workspace-active .fleet-nav-btn{color:#52657a!important;}body.fleet-workspace-active .fleet-nav-btn.is-active{background:#e5f1ff!important;color:#0759ae!important;border-color:#bdd8f5!important;}body.fleet-workspace-active .fleet-nav-btn.is-active svg{stroke:#0759ae!important;}body.fleet-workspace-active :is(.fleet-cta,.fleet-drawer-content .web-form-actions button[type=submit]){background:#0066c7!important;color:#fff!important;border-color:#0066c7!important;}body.fleet-workspace-active #fleet-web{color:#17283c!important;}body.fleet-workspace-active #tr-fleet-loading{background:#fff;color:#17283c;border-color:#cbd5e1;}body.fleet-workspace-active :is(.fleet-route-spinner,#tr-fleet-loading .tr-spinner){border-color:#cbd5e1;border-top-color:#0066c7;}body.fleet-workspace-active .fleet-shell :is(input:not([type=checkbox]),select,textarea){background:#fff!important;color:#17283c!important;border-color:#cbd5e1!important;}
 </style>
+
+<style id="fleet-contrast-v8">
+body.fleet-workspace-active .fleet-wo-status-ASSIGNED{--wo-status-color:#1e40af;--wo-status-bg:#dbeafe;--wo-status-stroke:#93b4ee;}
+body.fleet-workspace-active .fleet-wo-status-IN_PROGRESS{--wo-status-color:#5b21b6;--wo-status-bg:#ede9fe;--wo-status-stroke:#bba5eb;}
+body.fleet-workspace-active .fleet-wo-status-COMPLETED,body.fleet-workspace-active .fleet-wo-status-COMPLETE{--wo-status-color:#166534;--wo-status-bg:#dcfce7;--wo-status-stroke:#86c99c;}
+body.fleet-workspace-active .fleet-wo-status-REJECTED{--wo-status-color:#92400e;--wo-status-bg:#fef3c7;--wo-status-stroke:#e4b45e;}
+body.fleet-workspace-active .fleet-wo-status-CANCELLED,body.fleet-workspace-active .fleet-wo-status-CANCELED{--wo-status-color:#991b1b;--wo-status-bg:#fee2e2;--wo-status-stroke:#e8a0a0;}
+body.fleet-workspace-active .fleet-wo-status-CREATED,body.fleet-workspace-active .fleet-wo-status-OTHER{--wo-status-color:#334155;--wo-status-bg:#e2e8f0;--wo-status-stroke:#a8b5c5;}
+body.fleet-workspace-active .fleet-cal-event,body.fleet-workspace-active .fleet-info-status,body.fleet-workspace-active .fleet-shell .wo-status{color:var(--wo-status-color,#334155)!important;background:var(--wo-status-bg,#e2e8f0)!important;font-weight:700;}
+body.fleet-workspace-active .fleet-wo-row-actions button:not(:disabled),body.fleet-workspace-active .fleet-cal-btn:not(:disabled),body.fleet-workspace-active .fleet-quiet-btn:not(:disabled){color:#173b60;border-color:#a4b8cc;}
+body.fleet-workspace-active .fleet-cal-legend-item,body.fleet-workspace-active .wo-card-sub,body.fleet-workspace-active .wo-card-status-date,body.fleet-workspace-active .fleet-cal-foot{color:#334155;}
+@media(min-width:761px){body.fleet-workspace-active .fleet-cal-event{font-size:12px;}body.fleet-workspace-active .fleet-cal-legend-item{font-size:11px;}body.fleet-workspace-active .fleet-shell .wo-status{font-size:11px;}}
+</style>
 </head>
 
 <body class="fleet-guest">
