@@ -37,7 +37,7 @@ gtag('event', 'TrackReporterView2');
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <meta name="trackreporter-build" content="20261202-viewport-v3">
+  <meta name="trackreporter-build" content="20261202-layout-v5">
   <meta name="description" content="Document field work with GPS routes, timestamped photos and PDF reports. Manage your fleet and Work Orders with Track Reporter.">  
   <meta name="keywords" content="inspection report, inspection app, GPS evidence, photo evidence, insurance inspection, damage inspection, site inspection, field report, proof of work, audit report">
   <meta name="author" content="Track Reporter">
@@ -906,41 +906,26 @@ body:not(.fleet-workspace-active) .page > footer {background:#082b49!important;c
 <style id="public-main-heading-style">
 .public-main-heading{max-width:760px;margin:18px auto 0;padding:0 12px;text-align:center;box-sizing:border-box;color:#0f172a}.public-main-heading h1{font-size:clamp(22px,3.2vw,36px);line-height:1.15;letter-spacing:-.025em;margin:0;font-weight:750}body.fleet-workspace-active .public-main-heading{display:none!important}@media(max-width:640px){.public-main-heading{margin-top:12px}.public-main-heading h1{font-size:clamp(21px,5.5vw,27px)}#web-onboarding{margin-top:10px}}
 </style>
-<style id="fleet-mobile-fixed-bottom">
-@media (max-width:760px) {
-  body.fleet-workspace-active { --fleet-bottom-height: calc(66px + env(safe-area-inset-bottom, 0px)); }
-  body.fleet-workspace-active #fleet-content .fleet-shell {
-    box-sizing:border-box; height:100vh!important; height:100dvh!important;
-    min-height:0!important; padding-bottom:var(--fleet-bottom-height)!important;
-  }
-  body.fleet-workspace-active #fleet-content .fleet-shell-body {min-height:0!important; overflow:hidden;}
-  body.fleet-workspace-active #fleet-content .fleet-main {min-height:0!important; overflow-y:auto!important;}
-  body.fleet-workspace-active #fleet-content .fleet-mobile-nav {
-    position:fixed!important; inset:auto 0 0 0!important;
-    display:flex!important; width:100%!important; height:var(--fleet-bottom-height)!important;
-    box-sizing:border-box; margin:0!important; z-index:1900!important;
-    background:#101d2b!important; padding:8px 6px calc(8px + env(safe-area-inset-bottom, 0px))!important;
-    box-shadow:0 -4px 16px #0005;
-  }
-  body.fleet-workspace-active #fleet-status:not(:empty) {bottom:calc(var(--fleet-bottom-height) + 10px)!important;}
-}
-</style>
+
 <style id="public-use-cases-style">
 .public-use-cases{box-sizing:border-box;max-width:760px;margin:20px auto 24px;padding:0 12px;color:#0f172a}.public-use-cases>h2{text-align:center;font-size:clamp(20px,3vw,26px);line-height:1.2;margin:0 0 16px;color:#0f172a}.public-use-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 12px}.public-use-grid .tr-use{min-width:0;margin:0;padding:0;background:transparent;border:0;box-shadow:none}.public-use-grid img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:10px}.public-use-grid h3{font-size:15px;line-height:1.3;margin:7px 0 3px;color:#0f172a}.public-use-grid p{font-size:13px;line-height:1.4;margin:0;color:#334155}body.fleet-workspace-active .public-use-cases,body.fleet-login-requested .public-use-cases{display:none!important}@media(max-width:640px){.public-use-cases{margin:16px auto;padding:0 10px}.public-use-grid{gap:14px 9px}.public-use-grid h3{font-size:13px}.public-use-grid p{font-size:12px}.public-use-grid img{border-radius:8px}}
 </style>
-<style id="fleet-viewport-fix-20261202">
+<style id="fleet-mobile-layout-v5">
 body.fleet-login-requested .page > :not(#fleet-web):not(script):not(style),
-body.fleet-workspace-active .page > :not(#fleet-web):not(script):not(style) {display:none!important;}
-body.fleet-login-requested:not(.fleet-workspace-active) #fleet-web .fleet-heading-copy p {display:none!important;}
+body.fleet-workspace-active .page > :not(#fleet-web):not(script):not(style){display:none!important;}
+body.fleet-login-requested:not(.fleet-workspace-active) #fleet-web .fleet-heading-copy p{display:none!important;}
 @media(max-width:760px){
- body.fleet-workspace-active #fleet-web {position:fixed!important;top:var(--fleet-visible-top,0px)!important;left:var(--fleet-visible-left,0px)!important;width:var(--fleet-visible-width,100%)!important;height:var(--fleet-visible-height,100dvh)!important;min-height:0!important;overflow:hidden!important;z-index:1200;}
- body.fleet-workspace-active #fleet-content {height:100%!important;min-height:0!important;}
- body.fleet-workspace-active #fleet-content .fleet-shell {height:100%!important;min-height:0!important;padding-bottom:0!important;overflow:hidden!important;}
- body.fleet-workspace-active #fleet-content .fleet-shell-body {flex:1 1 0!important;min-height:0!important;overflow:hidden!important;}
- body.fleet-workspace-active #fleet-content .fleet-mobile-nav {position:relative!important;inset:auto!important;flex:0 0 auto!important;height:auto!important;min-height:var(--fleet-bottom-height)!important;z-index:1900!important;}
- body.fleet-workspace-active #fleet-status:not(:empty) {position:absolute!important;bottom:calc(var(--fleet-bottom-height) + 10px)!important;}
+ body.fleet-workspace-active #fleet-web{position:fixed!important;inset:auto!important;top:var(--fleet-visible-top,0px)!important;left:var(--fleet-visible-left,0px)!important;width:var(--fleet-visible-width,100%)!important;height:100vh!important;height:var(--fleet-visible-height,100dvh)!important;max-height:none!important;min-height:0!important;overflow:hidden!important;box-sizing:border-box!important;z-index:1200;}
+ body.fleet-workspace-active #fleet-content.fleet-workspace:not([hidden]){position:absolute!important;inset:0!important;width:auto!important;height:auto!important;max-height:none!important;min-height:0!important;overflow:hidden!important;}
+ body.fleet-workspace-active #fleet-content .fleet-shell{position:absolute!important;inset:0!important;display:flex!important;flex-direction:column!important;width:auto!important;height:auto!important;min-height:0!important;max-height:none!important;padding:0!important;overflow:hidden!important;}
+ body.fleet-workspace-active #fleet-content .fleet-topbar{flex:0 0 auto!important;}
+ body.fleet-workspace-active #fleet-content .fleet-shell-body{display:flex!important;flex:1 1 0px!important;min-height:0!important;max-height:none!important;height:auto!important;overflow:hidden!important;}
+ body.fleet-workspace-active #fleet-content .fleet-main{flex:1 1 0px!important;min-height:0!important;max-height:none!important;height:auto!important;overflow-y:auto!important;overflow-x:hidden!important;}
+ body.fleet-workspace-active #fleet-content .fleet-mobile-nav{position:static!important;inset:auto!important;display:flex!important;flex:0 0 auto!important;width:100%!important;height:auto!important;min-height:0!important;margin:0!important;box-sizing:border-box!important;padding:8px 6px calc(8px + env(safe-area-inset-bottom,0px))!important;z-index:20!important;}
+ body.fleet-workspace-active #fleet-status:not(:empty){position:absolute!important;bottom:80px!important;}
 }
 </style>
+
 </head>
 
 <body class="fleet-guest">
@@ -1187,7 +1172,7 @@ window.addEventListener('load', function() {
   window.__fleetModuleRequested = true;
   const script = document.createElement('script');
   script.type = 'module';
-  script.src = './app.min.js?v=20261202-viewport-v3';
+  script.src = './app.min.js?v=20261202-layout-v5';
   script.onerror = function () {
     const el = document.getElementById('fleet-status');
     if (el) el.textContent = 'Could not load My Fleet. Please refresh the page.';
