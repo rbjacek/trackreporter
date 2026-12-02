@@ -1115,6 +1115,26 @@ body.fleet-workspace-active .fleet-wo-row-actions button:not(:disabled),body.fle
 body.fleet-workspace-active .fleet-cal-legend-item,body.fleet-workspace-active .wo-card-sub,body.fleet-workspace-active .wo-card-status-date,body.fleet-workspace-active .fleet-cal-foot{color:#334155;}
 @media(min-width:761px){body.fleet-workspace-active .fleet-cal-event{font-size:12px;}body.fleet-workspace-active .fleet-cal-legend-item{font-size:11px;}body.fleet-workspace-active .fleet-shell .wo-status{font-size:11px;}}
 </style>
+<style id="fleet-calendar-v9">
+body.fleet-workspace-active .fleet-cal-cell.is-outside{opacity:1;background:#e8eef5;}
+body.fleet-workspace-active .fleet-cal-cell.is-outside .fleet-cal-day{color:#526579;}
+body.fleet-workspace-active .fleet-cal-day.is-today-date span:first-child{background:#0759ae;color:#fff;font-weight:800;}
+body.fleet-workspace-active .fleet-cal-btn.is-active:not(:disabled){background:#0759ae;color:#fff;border-color:#0759ae;font-weight:700;}
+@media(max-width:760px){
+ body.fleet-workspace-active #fleet-content .fleet-order-calendar[data-mode="month"] .fleet-cal-cell{min-height:47px!important;padding:2px;}
+ body.fleet-workspace-active #fleet-content .fleet-order-calendar[data-mode="month"] .fleet-cal-day{min-height:42px;padding:1px;gap:1px;}
+ body.fleet-workspace-active #fleet-content .fleet-cal-day span:last-child:not(:empty){background:#0759ae;color:#fff;border-color:#0759ae;font-weight:700;line-height:18px;}
+}
+</style>
+<style id="fleet-contrast-v10">
+body.fleet-workspace-active #fleet-empty-invite{background:#eaf5fb!important;border-color:#a9c8dc!important;color:#173b60!important;}
+body.fleet-workspace-active #fleet-empty-invite h4{color:#173b60!important;}
+body.fleet-workspace-active #fleet-empty-invite p{color:#334155!important;opacity:1!important;}
+body.fleet-workspace-active #fleet-empty-invite a{background:#0759ae!important;color:#fff!important;border-color:#0759ae!important;}
+body.fleet-workspace-active #fleet-content .fleet-report-bar-value{color:#334155!important;}
+body.fleet-workspace-active #fleet-content .fleet-report-bars{border-color:#b9c9d8;background:repeating-linear-gradient(to top,transparent 0,transparent calc(25% - 1px),#dce5ee calc(25% - 1px),#dce5ee 25%);}
+body.fleet-workspace-active #fleet-content .fleet-report-risk-pill:not(.is-overdue){color:#166534;}
+</style>
 </head>
 
 <body class="fleet-guest">
