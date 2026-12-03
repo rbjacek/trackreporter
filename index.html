@@ -37,7 +37,7 @@ gtag('event', 'TrackReporterView2');
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <meta name="trackreporter-build" content="20261203-light-v11">
+  <meta name="trackreporter-build" content="20261202-copy-v7">
   <meta name="description" content="Document field work with GPS routes, timestamped photos and PDF reports. Manage your fleet and Work Orders with Track Reporter.">  
   <meta name="keywords" content="inspection report, inspection app, GPS evidence, photo evidence, insurance inspection, damage inspection, site inspection, field report, proof of work, audit report">
   <meta name="author" content="Track Reporter">
@@ -905,7 +905,6 @@ body:not(.fleet-workspace-active) .page > footer {background:#082b49!important;c
 </style>
 <style id="public-main-heading-style">
 .public-main-heading{max-width:760px;margin:18px auto 0;padding:0 12px;text-align:center;box-sizing:border-box;color:#0f172a}.public-main-heading h1{font-size:clamp(22px,3.2vw,36px);line-height:1.15;letter-spacing:-.025em;margin:0;font-weight:750}body.fleet-workspace-active .public-main-heading{display:none!important}@media(max-width:640px){.public-main-heading{margin-top:12px}.public-main-heading h1{font-size:clamp(21px,5.5vw,27px)}#web-onboarding{margin-top:10px}}
-.public-main-heading h1{font-size:clamp(30px,5vw,48px);font-weight:800;letter-spacing:-.035em}.public-main-heading h1 span{color:#0756a6}.public-main-heading .tr-brand-promise{font-size:clamp(15px,2.2vw,20px);font-weight:600;color:#334155;line-height:1.35;margin:8px 0 4px}.public-main-heading .tr-brand-features{font-size:13px;color:#475569;margin:4px 0 0;line-height:1.4}body.fleet-login-requested .public-main-heading{display:none!important}@media(max-width:640px){.public-main-heading h1{font-size:clamp(26px,7vw,34px)}.public-main-heading .tr-brand-promise{font-size:15px}.public-main-heading .tr-brand-features{font-size:12px}}
 </style>
 
 <style id="public-use-cases-style">
@@ -932,217 +931,6 @@ body.fleet-workspace-active #fleet-status:not(:empty){position:absolute!importan
 }
 </style>
 
-<style id="fleet-light-theme-v7">
-
-body.fleet-workspace-active .wo-toolbar button,body.fleet-workspace-active .wo-toolbar select{background:#dce8f4;color:#3d3d3d;}
-body.fleet-workspace-active .wo-route-name{color:#14628a;}
-body.fleet-workspace-active .wo-overdue-badge{color:#8a1422;}
-body.fleet-workspace-active .wo-extra-meta .wo-due-overdue{color:#8a1422;}
-body.fleet-workspace-active .wo-extra-meta .wo-urgent{color:#8a5014;}
-body.fleet-workspace-active .wo-feedback.error{color:#8a1422;}
-body.fleet-workspace-active .wo-feedback.success{color:#148a3f;}
-
-body.fleet-workspace-active .web-admin-form input:not([type=checkbox]),body.fleet-workspace-active .web-admin-form select,body.fleet-workspace-active .web-admin-form textarea{background:#dbe9f5;}
-body.fleet-workspace-active .web-admin-form button,body.fleet-workspace-active .web-admin-trigger,body.fleet-workspace-active .wo-cancel-action{background:#dce8f4;color:#3d3d3d;}
-body.fleet-workspace-active .web-admin-form button[type=submit]{background:#dbeaf5;}
-body.fleet-workspace-active .web-admin-feedback.is-error{color:#8a1422;}
-body.fleet-workspace-active .web-admin-feedback.is-success{color:#148a3f;}
-body.fleet-workspace-active .wo-cancel-dialog{background:#dce8f4;color:#3d3d3d;}
-body.fleet-workspace-active .wo-pdf-action .wo-pdf-progress{background:#e0e8f0;}
-body.fleet-workspace-active .wo-sort-toolbar label{color:#30506f;}
-body.fleet-workspace-active{background:#f4f7fb;}
-body.fleet-workspace-active .page{background:#f4f7fb;}
-body.fleet-workspace-active #fleet-status:not(:empty){border:1px solid #c5d0dd;background:#f4f7fb;color:#1d5181;}
-body.fleet-workspace-active .fleet-shell{color:#2e4a70;background:#f4f7fb;--fleet-line:#c3cfdf;--fleet-panel:#f4f7fb;--fleet-muted:#2f3d4c;}
-body.fleet-workspace-active .fleet-shell input,body.fleet-workspace-active .fleet-shell select,body.fleet-workspace-active .fleet-shell textarea{color:#14558a;}
-body.fleet-workspace-active .fleet-topbar{background:#f4f7fb;}
-body.fleet-workspace-active #fleet-name{color:#144f8a;}
-body.fleet-workspace-active .fleet-top-state{color:#2f3e4b;}
-body.fleet-workspace-active #fleet-user{color:#2d3c4d;}
-body.fleet-workspace-active .fleet-top-account #fleet-logout{border:1px solid #c4cfde;background:#f4f7fb;color:#234d7b;}
-body.fleet-workspace-active .fleet-rail{background:#f4f7fb;}
-body.fleet-workspace-active .fleet-rail-caption{color:#313c49;}
-body.fleet-workspace-active .fleet-nav-btn{color:#2e3b4c;}
-body.fleet-workspace-active .fleet-nav-btn:hover{background:#dfe8f1;color:#3d3d3d;}
-body.fleet-workspace-active .fleet-nav-btn.is-active{background:#dde8f3;color:#14638a;border-color:#c1d2e1;}
-body.fleet-workspace-active .fleet-rail-foot{color:#323c48;}
-body.fleet-workspace-active .fleet-main{background:#f4f7fb;}
-body.fleet-workspace-active .fleet-screen-head h2{color:#255479;}
-body.fleet-workspace-active .fleet-quiet-btn{background:#dee7f2;color:#275577;border:1px solid #c3d0df;}
-body.fleet-workspace-active .fleet-quiet-btn:hover{background:#dfe7f1;}
-body.fleet-workspace-active .fleet-input{border:1px solid #c5d1dd;background:#f4f7fb;color:#14548a;}
-body.fleet-workspace-active .fleet-input::placeholder{color:#303d4a;}
-body.fleet-workspace-active .fleet-shell .fleet-member,body.fleet-workspace-active .fleet-shell .fleet-route{color:#20517e!important;}
-body.fleet-workspace-active .fleet-shell .fleet-member:hover,body.fleet-workspace-active .fleet-shell .fleet-route:hover{background:#e0e8f0!important;}
-body.fleet-workspace-active .fleet-shell .fleet-route.is-selected{background:#dce9f4!important;border-color:#c1d4e1!important;}
-body.fleet-workspace-active .fleet-shell .fleet-member small{color:#2f3d4c;}
-body.fleet-workspace-active .fleet-shell .fleet-route-selected-label{color:#14688a;}
-body.fleet-workspace-active .fleet-shell .fleet-route-controls button,body.fleet-workspace-active .fleet-shell .fleet-route-controls select{background:#dee9f2;border:1px solid #c1d2e1;color:#1b4f83;}
-body.fleet-workspace-active .fleet-shell #fleet-route-selection-info,body.fleet-workspace-active .fleet-shell #fleet-route-progress{color:#2d3f4e;}
-body.fleet-workspace-active #fleet-map-workspace .fleet-map-switch button,body.fleet-workspace-active #fleet-map-workspace #fleet-demo-pause{border:1px solid #c1d1e1;background:#dee8f2;color:#14598a;}
-body.fleet-workspace-active #fleet-map-workspace .fleet-map-switch button.active{background:#dbebf5;border-color:#c1d6e1;}
-body.fleet-workspace-active #fleet-map-workspace .fleet-map{border:1px solid #c3d1df;}
-body.fleet-workspace-active .fleet-shell .wo-card-wrap{border-bottom:1px solid #c2d1e0;}
-body.fleet-workspace-active .fleet-shell .wo-card.is-selected{background:#dbe9f5!important;}
-body.fleet-workspace-active .fleet-shell .wo-card:hover{background:#dfe8f1!important;}
-body.fleet-workspace-active .fleet-shell .wo-card.is-overdue:not(.is-selected){background:#eee2e82e!important;}
-body.fleet-workspace-active .fleet-shell .wo-card-title{color:#144f8a;}
-body.fleet-workspace-active .fleet-shell .wo-card-sub,body.fleet-workspace-active .fleet-shell .wo-card-status-date{color:#374e68;}
-body.fleet-workspace-active .fleet-wo-row-actions button{background:#dce9f4;border:1px solid #c1d2e1;color:#145a8a;}
-body.fleet-workspace-active .fleet-orders-summary{color:#355069;}
-body.fleet-workspace-active .fleet-shell #wo-status-filter{background:#dee8f2;color:#14558a;border:1px solid #c2d1e0;}
-body.fleet-workspace-active .fleet-shell #wo-show-routes{background:#dceaf4;border:1px solid #c1d5e1;color:#14658a;}
-body.fleet-workspace-active .fleet-orders-map-head{color:#1a5284;}
-body.fleet-workspace-active .fleet-orders-selected-details{background:#f4f7fb;border:1px solid #c2d1e0;color:#14578a;}
-body.fleet-workspace-active .fleet-wo-evidence-more{border:1px solid #c1d3e1;background:#dceaf4;color:#14618a;}
-body.fleet-workspace-active .fleet-wo-evidence-fact small{color:#365268;}
-body.fleet-workspace-active .fleet-wo-evidence-desc{color:#31506d;}
-body.fleet-workspace-active .fleet-directory-row.is-pending .fleet-directory-avatar{background:#f0e8e1;color:#8a5814;}
-body.fleet-workspace-active .fleet-directory-avatar{background:#dee8f2;color:#14648a;}
-body.fleet-workspace-active .fleet-directory-name{color:#165689;}
-body.fleet-workspace-active .fleet-directory-email{color:#303d4b;}
-body.fleet-workspace-active .fleet-mini-pill{background:#e0e8f0;border:1px solid #c3d1df;color:#314e6e;}
-body.fleet-workspace-active .fleet-mini-pill.is-live{color:#148a63;background:#f3fcfa;border-color:#c1e1db;}
-body.fleet-workspace-active .fleet-mini-pill.is-warning{color:#8a5414;background:#f2e9df;border-color:#e1d2c1;}
-body.fleet-workspace-active .fleet-directory-action{background:#dde9f3;border:1px solid #c1d2e1;color:#145f8a;}
-body.fleet-workspace-active #fleet-content .fleet-drawer{background:#f4f7fb;border-left:1px solid #c4d1de;}
-body.fleet-workspace-active .fleet-drawer-content .web-admin-form label{color:#2f5270;}
-body.fleet-workspace-active .fleet-drawer-content .web-admin-form input:not([type=checkbox]),body.fleet-workspace-active .fleet-drawer-content .web-admin-form textarea,body.fleet-workspace-active .fleet-drawer-content .web-admin-form select{background:#f3f7fb;color:#144c8a;border:1px solid #c5d2dd;}
-body.fleet-workspace-active .fleet-info-row small{color:#2e3e4d;}
-body.fleet-workspace-active .fleet-info-row strong{color:#14568a;}
-body.fleet-workspace-active .fleet-info-actions button{background:#dce9f4;color:#145c8a;border:1px solid #c1d4e1;}
-body.fleet-workspace-active .fleet-no-permission{border:1px solid #c3d0df;background:#f4f7fb;color:#2b3e4f;}
-body.fleet-workspace-active #fleet-unlinked-notice{border:1px solid #c4d2de;background:#dce9f4;color:#1c5782;}
-body.fleet-workspace-active #fleet-unlinked-notice #fleet-user{color:#275877;}
-body.fleet-workspace-active #fleet-unlinked-notice #fleet-logout{background:#dbe9f5;color:#3d3d3d;}
-@media(max-width:760px){body.fleet-workspace-active .fleet-mobile-nav{background:#f4f7fb;border-top:1px solid #c5d0de;}}
-body.fleet-workspace-active .fleet-order-calendar{background:#f3f7fb;border:1px solid #c2d1e0;}
-body.fleet-workspace-active .fleet-cal-toolbar{border-bottom:1px solid #c1d1e1;}
-body.fleet-workspace-active .fleet-cal-title{color:#14588a;}
-body.fleet-workspace-active .fleet-cal-count{color:#2c3e4e;}
-body.fleet-workspace-active .fleet-cal-btn{border:1px solid #c2d2e0;background:#dfe8f2;color:#1a5084;}
-body.fleet-workspace-active .fleet-cal-btn:hover{background:#dfe9f1;}
-body.fleet-workspace-active .fleet-cal-btn.is-active{background:#dcebf4;color:#3d3d3d;}
-body.fleet-workspace-active .fleet-cal-grid{background:#e0e9f0;}
-body.fleet-workspace-active .fleet-cal-weekday{color:#365168;background:#f3f7fc;}
-body.fleet-workspace-active .fleet-cal-cell{background:#f3f7fb;}
-body.fleet-workspace-active .fleet-cal-cell.is-outside{background:#f4f7fb;}
-body.fleet-workspace-active .fleet-cal-cell.is-selected{background:#dceaf4;}
-body.fleet-workspace-active .fleet-cal-day{color:#2b4f73;}
-body.fleet-workspace-active .fleet-cal-day:hover{color:#3d3d3d;}
-body.fleet-workspace-active .fleet-cal-event{color:#144f8a;}
-body.fleet-workspace-active .fleet-cal-more{color:#375167;}
-body.fleet-workspace-active .fleet-cal-legend{border-top:1px solid #c1d1e1;}
-body.fleet-workspace-active .fleet-cal-legend-item{color:#31516d;}
-body.fleet-workspace-active .fleet-cal-foot{color:#2d3f4d;}
-body.fleet-workspace-active .fleet-wo-agenda-heading{color:#2e5170;border-bottom:1px solid #c1d3e1;background:#f3f7fc;}
-body.fleet-workspace-active .fleet-wo-agenda-heading span:last-child{color:#2d3e4d;}
-body.fleet-workspace-active .fleet-wo-quick-meta{color:#2b3f4f;}
-body.fleet-workspace-active .fleet-info-status{color:#14568a;}
-body.fleet-workspace-active .fleet-wo-history{border:1px solid #c1d1e1;background:#f3f7fb;}
-body.fleet-workspace-active .fleet-wo-history h4{color:#145c8a;}
-body.fleet-workspace-active .fleet-wo-history-item:not(:last-child):before{background:#e0e9f0;}
-body.fleet-workspace-active .fleet-wo-history-dot{border:3px solid #c1d1e1;}
-body.fleet-workspace-active .fleet-wo-history-text strong{color:#14578a;}
-body.fleet-workspace-active .fleet-wo-history-text time{color:#2b3e4f;}
-body.fleet-workspace-active .fleet-wo-history-empty{color:#2c3f4e;}
-body.fleet-workspace-active .fleet-wo-history .fleet-wo-due-note{color:#7a5e25;border-top:1px solid #c1d1e1;}
-body.fleet-workspace-active .fleet-wo-history .fleet-wo-due-note.is-overdue{color:#8a1414;}
-body.fleet-workspace-active .fleet-shell .wo-status{color:#145a8a;}
-body.fleet-workspace-active .fleet-shell .fleet-wo-quick-meta{color:#365268;}
-body.fleet-workspace-active .fleet-member-scope-bar{background:#f3f8fc;border-bottom:1px solid #c1d8e1;color:#14638a;}
-body.fleet-workspace-active .fleet-member-scope-bar strong{color:#3d3d3d;}
-body.fleet-workspace-active .fleet-member-scope-help{color:#2f5b6f;}
-body.fleet-workspace-active .fleet-member-scope-bar button{color:#14668a;background:#dbebf5;border:1px solid #c1d7e1;}
-body.fleet-workspace-active .fleet-member-scope-bar button:hover{background:#dcebf5;color:#3d3d3d;}
-body.fleet-workspace-active .fleet-member-select:hover{background:#dee8f2;}
-body.fleet-workspace-active .fleet-directory-row.is-member-selected{background:#dbeaf5;}
-body.fleet-workspace-active .fleet-directory-row.is-member-selected .fleet-member-select .fleet-directory-name{color:#14688a;}
-body.fleet-workspace-active #fleet-content .fleet-list-top{background:#f4f7fb;}
-body.fleet-workspace-active #fleet-content .fleet-members-controls{background:#f4f7fb;}
-body.fleet-workspace-active #fleet-content #fleet-wo-toolbar-top{background:#f4f7fb;border-top:1px solid #c3d2e0;border-bottom:1px solid #c3d2e0;}
-body.fleet-workspace-active #fleet-content .fleet-reports-note{color:#34546a;}
-body.fleet-workspace-active #fleet-content .fleet-report-range-label{color:#2e3f4d;}
-body.fleet-workspace-active #fleet-content .fleet-report-kpi{background:#f4f7fb;border:1px solid #c2d1e0;}
-body.fleet-workspace-active #fleet-content .fleet-report-kpi.is-ontime{border-left:3px solid #c1e1d5;}
-body.fleet-workspace-active #fleet-content .fleet-report-kpi-label{color:#2c3f4f;}
-body.fleet-workspace-active #fleet-content .fleet-report-kpi-value{color:#14488a;}
-body.fleet-workspace-active #fleet-content .fleet-report-kpi-detail{color:#2e3d4c;}
-body.fleet-workspace-active #fleet-content .fleet-report-card{background:#f4f7fb;border:1px solid #c2d1e0;}
-body.fleet-workspace-active #fleet-content .fleet-report-card h3{color:#155489;}
-body.fleet-workspace-active #fleet-content .fleet-report-card-head p{color:#2c3f4f;}
-body.fleet-workspace-active #fleet-content .fleet-report-chart-legend{color:#375367;}
-body.fleet-workspace-active #fleet-content .fleet-report-chart{border-bottom:1px solid #c3d1df;}
-body.fleet-workspace-active #fleet-content .fleet-report-week-label{color:#2d404e;}
-body.fleet-workspace-active #fleet-content .fleet-report-footnote{color:#2f3f4b;}
-body.fleet-workspace-active #fleet-content .fleet-report-status-bar{background:#e2e9ee;}
-body.fleet-workspace-active #fleet-content .fleet-report-status-row strong{color:#14498a;}
-body.fleet-workspace-active #fleet-content .fleet-report-status-name{color:#365169;}
-body.fleet-workspace-active #fleet-content .fleet-report-pill{border:1px solid #c4d1de;background:#dfe8f2;color:#2f5170;}
-body.fleet-workspace-active #fleet-content .fleet-report-risk-row{background:#dde9f3;border:1px solid #c2d2e0;color:#205a7e;}
-body.fleet-workspace-active #fleet-content .fleet-report-risk-row:hover{background:#dde9f3;border-color:#c1d5e1;}
-body.fleet-workspace-active #fleet-content .fleet-report-risk-summary small{color:#2d3f4d;}
-body.fleet-workspace-active #fleet-content .fleet-report-risk-meta{color:#365268;}
-body.fleet-workspace-active #fleet-content .fleet-report-risk-pill{background:#dcf3f4;color:#148a51;}
-body.fleet-workspace-active #fleet-content .fleet-report-risk-pill.is-overdue{background:#efe1e7;color:#8a1422;}
-body.fleet-workspace-active #fleet-content .fleet-report-empty{color:#2d404d;}
-body.fleet-workspace-active #fleet-unlinked-notice.fleet-access-notice{border:1px solid #c2d5e0;background:#f3f8fb;color:#195e85;}
-body.fleet-workspace-active .fleet-access-notice h3{color:#3d3d3d;}
-body.fleet-workspace-active .fleet-access-actions button,body.fleet-workspace-active .fleet-access-actions a{border:1px solid #c5d3dd;background:#dde9f3;color:#14588a;}
-body.fleet-workspace-active .fleet-access-actions button:first-child{background:#dbeef5;}
-@media(max-width:760px){body.fleet-workspace-active #fleet-content .fleet-cal-day span:last-child:not(:empty){background:#dcebf4;}}
-
-
-
-
-
-
-
-
-
-body.fleet-workspace-active #tr-fleet-loading{background:#dce9f4;color:#3d3d3d;border:1px solid #c3d3df;}
-body.fleet-workspace-active{color-scheme:light;background:#f4f7fb!important;color:#17283c!important;}body.fleet-workspace-active .page,body.fleet-workspace-active .fleet-shell,body.fleet-workspace-active .fleet-main{background:#f4f7fb!important;color:#17283c!important;}body.fleet-workspace-active .fleet-shell{--fleet-line:#d5e0eb;--fleet-panel:#fff;--fleet-muted:#52657a;--fleet-accent:#0066c7;}body.fleet-workspace-active :is(.fleet-topbar,.fleet-rail,.fleet-mobile-nav){background:#fff!important;border-color:#d5e0eb!important;color:#17283c!important;}body.fleet-workspace-active .fleet-nav-btn{color:#52657a!important;}body.fleet-workspace-active .fleet-nav-btn.is-active{background:#e5f1ff!important;color:#0759ae!important;border-color:#bdd8f5!important;}body.fleet-workspace-active .fleet-nav-btn.is-active svg{stroke:#0759ae!important;}body.fleet-workspace-active :is(.fleet-cta,.fleet-drawer-content .web-form-actions button[type=submit]){background:#0066c7!important;color:#fff!important;border-color:#0066c7!important;}body.fleet-workspace-active #fleet-web{color:#17283c!important;}body.fleet-workspace-active #tr-fleet-loading{background:#fff;color:#17283c;border-color:#cbd5e1;}body.fleet-workspace-active :is(.fleet-route-spinner,#tr-fleet-loading .tr-spinner){border-color:#cbd5e1;border-top-color:#0066c7;}body.fleet-workspace-active .fleet-shell :is(input:not([type=checkbox]),select,textarea){background:#fff!important;color:#17283c!important;border-color:#cbd5e1!important;}
-</style>
-<style id="fleet-contrast-v8">
-body.fleet-workspace-active .fleet-wo-status-ASSIGNED{--wo-status-color:#1e40af;--wo-status-bg:#dbeafe;--wo-status-stroke:#93b4ee;}
-body.fleet-workspace-active .fleet-wo-status-IN_PROGRESS{--wo-status-color:#5b21b6;--wo-status-bg:#ede9fe;--wo-status-stroke:#bba5eb;}
-body.fleet-workspace-active .fleet-wo-status-COMPLETED,body.fleet-workspace-active .fleet-wo-status-COMPLETE{--wo-status-color:#166534;--wo-status-bg:#dcfce7;--wo-status-stroke:#86c99c;}
-body.fleet-workspace-active .fleet-wo-status-REJECTED{--wo-status-color:#92400e;--wo-status-bg:#fef3c7;--wo-status-stroke:#e4b45e;}
-body.fleet-workspace-active .fleet-wo-status-CANCELLED,body.fleet-workspace-active .fleet-wo-status-CANCELED{--wo-status-color:#991b1b;--wo-status-bg:#fee2e2;--wo-status-stroke:#e8a0a0;}
-body.fleet-workspace-active .fleet-wo-status-CREATED,body.fleet-workspace-active .fleet-wo-status-OTHER{--wo-status-color:#334155;--wo-status-bg:#e2e8f0;--wo-status-stroke:#a8b5c5;}
-body.fleet-workspace-active .fleet-cal-event,body.fleet-workspace-active .fleet-info-status,body.fleet-workspace-active .fleet-shell .wo-status{color:var(--wo-status-color,#334155)!important;background:var(--wo-status-bg,#e2e8f0)!important;font-weight:700;}
-body.fleet-workspace-active .fleet-wo-row-actions button:not(:disabled),body.fleet-workspace-active .fleet-cal-btn:not(:disabled),body.fleet-workspace-active .fleet-quiet-btn:not(:disabled){color:#173b60;border-color:#a4b8cc;}
-body.fleet-workspace-active .fleet-cal-legend-item,body.fleet-workspace-active .wo-card-sub,body.fleet-workspace-active .wo-card-status-date,body.fleet-workspace-active .fleet-cal-foot{color:#334155;}
-@media(min-width:761px){body.fleet-workspace-active .fleet-cal-event{font-size:12px;}body.fleet-workspace-active .fleet-cal-legend-item{font-size:11px;}body.fleet-workspace-active .fleet-shell .wo-status{font-size:11px;}}
-</style>
-<style id="fleet-calendar-v9">
-body.fleet-workspace-active .fleet-cal-cell.is-outside{opacity:1;background:#e8eef5;}
-body.fleet-workspace-active .fleet-cal-cell.is-outside .fleet-cal-day{color:#526579;}
-body.fleet-workspace-active .fleet-cal-day.is-today-date span:first-child{background:#0759ae;color:#fff;font-weight:800;}
-body.fleet-workspace-active .fleet-cal-btn.is-active:not(:disabled){background:#0759ae;color:#fff;border-color:#0759ae;font-weight:700;}
-@media(max-width:760px){
- body.fleet-workspace-active #fleet-content .fleet-order-calendar[data-mode="month"] .fleet-cal-cell{min-height:47px!important;padding:2px;}
- body.fleet-workspace-active #fleet-content .fleet-order-calendar[data-mode="month"] .fleet-cal-day{min-height:42px;padding:1px;gap:1px;}
- body.fleet-workspace-active #fleet-content .fleet-cal-day span:last-child:not(:empty){background:#0759ae;color:#fff;border-color:#0759ae;font-weight:700;line-height:18px;}
-}
-</style>
-<style id="fleet-contrast-v10">
-body.fleet-workspace-active #fleet-empty-invite{background:#eaf5fb!important;border-color:#a9c8dc!important;color:#173b60!important;}
-body.fleet-workspace-active #fleet-empty-invite h4{color:#173b60!important;}
-body.fleet-workspace-active #fleet-empty-invite p{color:#334155!important;opacity:1!important;}
-body.fleet-workspace-active #fleet-empty-invite a{background:#0759ae!important;color:#fff!important;border-color:#0759ae!important;}
-body.fleet-workspace-active #fleet-content .fleet-report-bar-value{color:#334155!important;}
-body.fleet-workspace-active #fleet-content .fleet-report-bars{border-color:#b9c9d8;background:repeating-linear-gradient(to top,transparent 0,transparent calc(25% - 1px),#dce5ee calc(25% - 1px),#dce5ee 25%);}
-body.fleet-workspace-active #fleet-content .fleet-report-risk-pill:not(.is-overdue){color:#166534;}
-</style>
-<style id="fleet-light-final-20261203">
-body.fleet-workspace-active {color-scheme:light!important;background:#f4f7fb!important;}
-body.fleet-workspace-active .page,body.fleet-workspace-active #fleet-content .fleet-shell,body.fleet-workspace-active #fleet-content .fleet-main {background:#f4f7fb!important;color:#24374b!important;}
-body.fleet-workspace-active #fleet-content :is(.fleet-topbar,.fleet-rail,.fleet-mobile-nav,.fleet-list-panel,.fleet-orders-panel,.fleet-member-directory,.fleet-map-slot){background:#fff!important;color:#24374b!important;border-color:#c3cfdf!important;}
-body.fleet-workspace-active #fleet-content .wo-pdf-error{color:#991b1b!important;}
-body.fleet-workspace-active #fleet-content .wo-sort-toolbar select{background:#fff!important;color:#24374b!important;border-color:#a4b8cc!important;}
-body.fleet-workspace-active #tr-fleet-loading{background:#fff;color:#24374b;border-color:#a4b8cc;}
-</style>
 </head>
 
 <body class="fleet-guest">
@@ -1167,7 +955,7 @@ body.fleet-workspace-active #tr-fleet-loading{background:#fff;color:#24374b;bord
 
 
 
-<header class="public-main-heading"><h1>No proof. <span>No payment.</span></h1><p class="tr-brand-promise">Document your work. Avoid disputes. Get paid.</p></header>
+<header class="public-main-heading"><h1>Document your work. Avoid disputes. Get paid.</h1></header>
 <section id="web-onboarding" aria-label="Discover Track Reporter"><div class="ob-top"><strong>Track Reporter</strong><span id="ob-count" aria-live="polite">1 / 4</span></div><div class="ob-progress" aria-hidden="true"><span></span><span></span><span></span><span></span></div><article class="ob-slide" data-step="1" ><img src="marketing/delivery.webp" alt="Record your routes" fetchpriority="high" decoding="async"><h1>No proof. No payment.</h1><p>Protect your income. Record GPS evidence of site visits, deliveries and inspections – even offline.</p></article><article class="ob-slide" data-step="2" hidden><img src="marketing/inspection.webp" alt="Document your field work" loading="lazy" decoding="async"><h2>Make every photo count</h2><p>Document your work with photos automatically linked to GPS coordinates, date and time.</p></article><article class="ob-slide" data-step="3" hidden><img src="marketing/maintenance.webp" alt="Manage your entire team" loading="lazy" decoding="async"><h2>Avoid disputes. Get paid.</h2><p>Create professional PDF reports with maps, timelines, photos and integrity status. Browse your work history and share evidence with customers.</p></article><article class="ob-slide" data-step="4" hidden><img src="marketing/hero.webp" alt="Create your report" loading="lazy" decoding="async"><h2>Know where and when your team works</h2><p>Assign Work Orders, monitor your fleet live and document completed jobs with GPS routes and photos.</p></article><div class="ob-actions"><a id="ob-cta" href="https://play.google.com/store/apps/details?id=com.trackreporter">Create your report now</a></div><div class="ob-bottom"><button id="ob-back" type="button" disabled>Back</button><div class="ob-dots"><button type="button" data-go="0" aria-label="Step 1"></button><button type="button" data-go="1" aria-label="Step 2"></button><button type="button" data-go="2" aria-label="Step 3"></button><button type="button" data-go="3" aria-label="Step 4"></button></div><button id="ob-next" type="button">Next ›</button></div></section>
 <script>
 (function(){const root=document.getElementById('web-onboarding'), slides=[...root.querySelectorAll('.ob-slide')], dots=[...root.querySelectorAll('[data-go]')], bars=[...root.querySelectorAll('.ob-progress span')], next=document.getElementById('ob-next'), back=document.getElementById('ob-back'), cta=document.getElementById('ob-cta');let step=0;const track=(name,params)=>{if(typeof gtag==='function')gtag('event',name,params)};function show(n){step=Math.max(0,Math.min(3,n));slides.forEach((s,i)=>s.hidden=i!==step);dots.forEach((d,i)=>d.setAttribute('aria-current',i===step?'step':'false'));bars.forEach((b,i)=>b.classList.toggle('filled',i<=step));document.getElementById('ob-count').textContent=(step+1)+' / 4';back.disabled=step===0;next.textContent=step===3?"Start over":"Next ›";next.disabled=false;track('web_onboarding_view',{step:step+1});}next.onclick=()=>{track('web_onboarding_next',{step:step+1});show(step===3?0:step+1)};back.onclick=()=>show(step-1);dots.forEach((d,i)=>d.onclick=()=>show(i));cta.addEventListener('click',()=>{track('web_google_play_click',{step:step+1,source:'onboarding'});track('conversion',{'send_to':'AW-17236374089/leRNCLrjh8McEMnk-JpA','value':1,'currency':'PLN'});});let x=0,y=0;root.addEventListener("touchstart",e=>{x=e.changedTouches[0].clientX;y=e.changedTouches[0].clientY},{passive:true});root.addEventListener("touchend",e=>{const dx=e.changedTouches[0].clientX-x,dy=e.changedTouches[0].clientY-y;if(Math.abs(dx)>50&&Math.abs(dx)>Math.abs(dy)*1.5)show(step+(dx<0?1:-1));},{passive:true});show(0);})();
