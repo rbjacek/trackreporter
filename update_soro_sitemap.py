@@ -13,7 +13,10 @@ NS = 'http://www.sitemaps.org/schemas/sitemap/0.9'
 
 
 def build(script):
-    match = re.search(r'\bvar\s+SORO_ARTICLES\s*=\s*', script)
+match = re.search(
+    r'\b(?:(?:var|let|const)\s+)?(?:window\.)?SORO_ARTICLES\s*=\s*',
+    script
+)
     if not match:
         raise ValueError('SORO_ARTICLES not found; existing sitemap preserved')
     articles, _ = json.JSONDecoder().raw_decode(script[match.end():])
