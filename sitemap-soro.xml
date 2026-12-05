@@ -1,7 +1,13 @@
 <?xml version='1.0' encoding='utf-8'?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://www.trackreporter.com/blog/?post=audit-trail-for-field-work</loc>
+  </url>
+  <url>
     <loc>https://www.trackreporter.com/blog/?post=choosing-construction-site-inspection-app</loc>
+  </url>
+  <url>
+    <loc>https://www.trackreporter.com/blog/?post=document-site-visits-with-gps-evidence</loc>
   </url>
   <url>
     <loc>https://www.trackreporter.com/blog/?post=employee-route-history-tracking</loc>
@@ -16,6 +22,9 @@
     <loc>https://www.trackreporter.com/blog/?post=insurance-damage-inspection-app</loc>
   </url>
   <url>
+    <loc>https://www.trackreporter.com/blog/?post=link-work-orders-to-gps-job-evidence</loc>
+  </url>
+  <url>
     <loc>https://www.trackreporter.com/blog/?post=live-field-team-tracking</loc>
   </url>
   <url>
@@ -23,5 +32,8 @@
   </url>
   <url>
     <loc>https://www.trackreporter.com/blog/?post=property-maintenance-proof-of-service</loc>
+  </url>
+  <url>
+    <loc>https://www.trackreporter.com/blog/?post=track-maintenance-visit-completion</loc>
   </url>
 </urlset>
